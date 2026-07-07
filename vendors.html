@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vendors — Elmwood Village Farmers Market</title>
+  <meta name="description" content="Browse the ~38 producer-only vendors of the Elmwood Village Farmers Market: farms, bakeries, creameries, drinks, and specialty foods — all grown or made in Western New York.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="vendors">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header id="site-header" class="site-header"></header>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="wrap">
+        <span class="eyebrow">The directory</span>
+        <h1>Every table, a producer.</h1>
+        <p class="lede">Roughly <span data-cfg="vendorCount"></span> Western New York farms and food makers set up on the parkway each Saturday. Every single one grows, raises, or makes what they sell — that's the producer-only promise.</p>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="wrap">
+        <div class="flex-between">
+          <div class="filter-bar" id="vendor-filters" role="group" aria-label="Filter vendors by category" style="margin-bottom:0"></div>
+          <span class="note" id="vendor-count-label" aria-live="polite"></span>
+        </div>
+        <div id="vendor-grid" class="card-grid card-grid--3 mt-2"></div>
+        <div class="panel mt-3">
+          <h3>A note on rotating vendors</h3>
+          <p style="color:var(--ink-soft);margin:0">New York State wineries, breweries, cideries, and distilleries appear at the market on a <strong>rotating weekly basis</strong> — you'll usually find one or two pouring on any given Saturday, but the lineup changes week to week. Look for the “Rotating” tag above.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="wrap">
+        <div class="cta-banner reveal">
+          <h2>Grow it? Make it? Join us.</h2>
+          <p>We welcome applications from producer-only vendors across Western New York.</p>
+          <a class="btn btn--solid" href="apply.html">Vendor applications</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/vendors-data.js"></script>
+  <script src="js/news-data.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>

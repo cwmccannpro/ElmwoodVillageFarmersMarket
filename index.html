@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elmwood Village Farmers Market — Producer-Only Market in Buffalo, NY</title>
+  <meta name="description" content="A producer-only farmers market on Bidwell Parkway at Elmwood Avenue in Buffalo, NY. Every Saturday 8am–1pm, May through November. Every vendor grows or makes what they sell.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header id="site-header" class="site-header"></header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <svg class="hero-leaves" viewBox="0 0 520 520" fill="none" aria-hidden="true">
+        <g stroke="#6FA23C" stroke-width="2.2" stroke-linecap="round" opacity="0.55">
+          <path d="M80 470 C 160 340, 260 220, 430 80"/>
+          <path d="M150 380 c 0 -52 32 -84 84 -84 0 52 -32 84 -84 84z"/>
+          <path d="M150 380 c 26 -26 52 -52 84 -84"/>
+          <path d="M235 290 c -52 0 -84 -32 -84 -84 52 0 84 32 84 84z"/>
+          <path d="M235 290 c -26 -26 -52 -52 -84 -84"/>
+          <path d="M320 200 c 0 -44 26 -70 70 -70 0 44 -26 70 -70 70z"/>
+          <path d="M320 200 c 22 -22 44 -44 70 -70"/>
+          <path d="M100 440 c -44 0 -70 -26 -70 -70 44 0 70 26 70 70z"/>
+          <path d="M100 440 c -22 -22 -44 -44 -70 -70"/>
+        </g>
+        <g fill="#D9A441" opacity="0.7">
+          <circle cx="452" cy="62" r="5"/><circle cx="470" cy="94" r="3.5"/><circle cx="434" cy="98" r="3"/>
+        </g>
+      </svg>
+      <div class="hero-inner">
+        <span class="chip"><span class="dot" aria-hidden="true"></span>Season: <span data-cfg="seasonRange"></span></span>
+        <h1 class="mt-2">A <em>producer-only</em> market in the heart of Buffalo.</h1>
+        <p class="hero-lede">Every Saturday morning on historic Bidwell Parkway, <span data-cfg="vendorCount"></span> local farmers and makers sell only what they grow, raise, and make themselves. No resellers. No middlemen.</p>
+        <div class="hero-actions">
+          <a class="btn btn--solid" href="vendors.html">Meet the vendors</a>
+          <a class="btn btn--ghost" href="contact.html">Plan your visit</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ THE ESSENTIALS ============ -->
+    <section class="essentials" aria-label="Market essentials">
+      <div class="wrap">
+        <div class="essentials-grid">
+          <div class="essential-card">
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M3 10h18M8 3v4M16 3v4"/><circle cx="12" cy="15" r="1.2" fill="currentColor" stroke="none"/></svg></span>
+            <h3>When</h3>
+            <span class="big" data-cfg="whenLine"></span>
+            <p class="sub"><span data-cfg="seasonRange"></span> · rain or shine</p>
+          </div>
+          <div class="essential-card">
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+            <h3>Where</h3>
+            <span class="big">Bidwell Pkwy at Elmwood Ave</span>
+            <p class="sub">On the Olmsted-designed parkway, Buffalo, NY</p>
+          </div>
+          <div class="essential-card">
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h16l-1.6 9a2 2 0 0 1-2 1.7H7.6a2 2 0 0 1-2-1.7L4 10z"/><path d="M8 10l3.2-6M16 10l-3.2-6"/><path d="M9 14v3M12 14v3M15 14v3"/></svg></span>
+            <h3>What</h3>
+            <span class="big">Producer-only, ~<span data-cfg="vendorCount"></span> vendors</span>
+            <p class="sub">Every vendor grows or makes what they sell</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WELCOME / PRODUCER-ONLY ============ -->
+    <section class="section">
+      <div class="wrap">
+        <div class="split">
+          <div class="prose reveal">
+            <span class="eyebrow">Welcome to the market</span>
+            <h2 class="section-title">What “producer-only” actually means</h2>
+            <p>For more than two decades, the Elmwood Village Farmers Market has held to one simple rule: <strong>if you sell it here, you grew it or made it.</strong> The person behind every table is the farmer, the baker, the cheesemaker, or the brewer themselves.</p>
+            <p>That means no resellers, no wholesale produce trucked in from auction — and every dollar you spend stays with a Western New York farm or small business.</p>
+            <ul class="checklist">
+              <li>Fresh produce picked hours — not weeks — before you buy it</li>
+              <li>Answers straight from the grower: how it was raised, what to do with it</li>
+              <li>Bread, cheese, honey, flowers, coffee, wine, and more, all made locally</li>
+            </ul>
+            <p class="mt-2"><a class="btn btn--ghost" href="about.html">Our story</a></p>
+          </div>
+          <div class="reveal">
+            <div class="ph ph--tomato ph--tall" role="img" aria-label="Placeholder: a market stand overflowing with ripe summer tomatoes and peppers"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHAT YOU'LL FIND ============ -->
+    <section class="section section--tight">
+      <div class="wrap">
+        <div class="split split--flip">
+          <div class="reveal">
+            <div class="ph ph--flowers ph--tall" role="img" aria-label="Placeholder: buckets of fresh-cut dahlias and sunflowers at a flower stall"></div>
+          </div>
+          <div class="prose reveal">
+            <span class="eyebrow">Every Saturday</span>
+            <h2 class="section-title">What you’ll find on the parkway</h2>
+            <p>The market follows the seasons — spring bedding plants and greens, high-summer sweet corn and stone fruit, autumn squash and cider. Around the produce you’ll find naturally leavened bread, farmstead cheese, pastured eggs and meat, raw honey and maple, cut flowers, fresh-roasted coffee, and a rotating cast of local wineries, breweries, and distilleries.</p>
+            <p>Bring a tote, bring the dog, bring the kids. There’s live music most Saturdays and always someone worth talking to.</p>
+            <p class="mt-2"><a class="btn btn--ghost" href="vendors.html">Browse all vendors</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DOUBLE UP FOOD BUCKS ============ -->
+    <section class="section section--tight">
+      <div class="wrap">
+        <div class="callout-dufb reveal">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 6.5v11M15.2 8.8c-.6-1-1.8-1.6-3.2-1.6-1.7 0-3 .9-3 2.3 0 3.2 6.4 1.7 6.4 4.9 0 1.5-1.4 2.4-3.2 2.4-1.6 0-2.9-.7-3.5-1.8"/></svg>
+          <div>
+            <h2>SNAP dollars go twice as far here.</h2>
+            <p>We proudly participate in <strong>Double Up Food Bucks NY</strong> — swipe your SNAP/EBT card at the market info tent and get a dollar-for-dollar match on fresh fruits and vegetables. Spend $20, take home $40 of fresh, local food. Everyone is welcome at this market.</p>
+          </div>
+          <a class="btn btn--terracotta" href="https://www.doubleupnys.com" target="_blank" rel="noopener">How it works</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURED VENDORS ============ -->
+    <section class="section">
+      <div class="wrap">
+        <div class="flex-between mb-2 reveal">
+          <div>
+            <span class="eyebrow">The people behind the tables</span>
+            <h2 class="section-title" style="margin-bottom:0">Featured vendors</h2>
+          </div>
+          <a class="btn btn--ghost" href="vendors.html">See all <span data-cfg="vendorCount"></span> vendors</a>
+        </div>
+        <div id="featured-vendors" class="card-grid card-grid--4 reveal"></div>
+      </div>
+    </section>
+
+    <!-- ============ NEWS TEASER ============ -->
+    <section class="section section--tight">
+      <div class="wrap">
+        <div class="flex-between mb-2 reveal">
+          <div>
+            <span class="eyebrow">From the market</span>
+            <h2 class="section-title" style="margin-bottom:0">Latest news</h2>
+          </div>
+          <a class="btn btn--ghost" href="news.html">All news</a>
+        </div>
+        <div id="news-teaser" class="card-grid card-grid--3 reveal"></div>
+      </div>
+    </section>
+
+    <!-- ============ VENDOR CTA ============ -->
+    <section class="section section--tight">
+      <div class="wrap">
+        <div class="cta-banner reveal">
+          <h2>Want to become a <span data-cfg="nextSeasonYear"></span> vendor?</h2>
+          <p>We’re always looking for Western New York growers and makers who sell what they produce. Learn what it takes to join the parkway.</p>
+          <a id="vendor-cta-btn" class="btn btn--solid" href="apply.html">Apply to be a vendor</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/vendors-data.js"></script>
+  <script src="js/news-data.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>

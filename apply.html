@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vendor Applications — Elmwood Village Farmers Market</title>
+  <meta name="description" content="Apply to be a producer-only vendor at the Elmwood Village Farmers Market in Buffalo, NY. Community organizations may also apply to table at the market.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="apply">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header id="site-header" class="site-header"></header>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="wrap">
+        <span class="eyebrow">Join the market</span>
+        <h1>Vendor applications</h1>
+        <p class="lede">If you grow it, raise it, bake it, brew it, or make it in Western New York, we'd love to hear from you.</p>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="wrap">
+
+        <!-- Status banner renders from js/config.js → applications -->
+        <div id="application-status"></div>
+
+        <div class="split">
+          <div class="prose reveal">
+            <span class="eyebrow">Vendor information</span>
+            <h2 class="section-title">What we look for</h2>
+            <p>The Elmwood Village Farmers Market is a <strong>producer-only</strong> market. That's not a slogan — it's the standard every vendor commits to:</p>
+            <ul class="checklist">
+              <li><strong>You sell what you produce.</strong> Everything at your table is grown, raised, or made by you or your operation. No resold or brokered goods.</li>
+              <li><strong>You're local.</strong> Vendors come from farms and kitchens across Western New York.</li>
+              <li><strong>You show up.</strong> Our shoppers count on their favorite stands. We prioritize vendors who can commit to the full season of Saturdays, <span data-cfg="seasonStart"></span> through <span data-cfg="seasonEnd"></span>.</li>
+              <li><strong>You're licensed and insured</strong> as required for your product category (NYS Ag &amp; Markets, Health Department, liability coverage).</li>
+            </ul>
+            <p class="mt-2">Questions before applying? Email <a data-cfg-href="email" href="#"><span data-cfg="email"></span></a> — we're happy to talk through whether your product is a fit.</p>
+          </div>
+          <div class="reveal">
+            <div class="ph ph--bread ph--tall" role="img" aria-label="Placeholder: a baker arranging fresh loaves on a market table at sunrise"></div>
+          </div>
+        </div>
+
+        <!-- ============ COMMUNITY ORGANIZATIONS ============ -->
+        <div class="panel mt-3 reveal anchor-offset" id="community">
+          <div class="split" style="align-items:start; gap:2rem">
+            <div>
+              <span class="eyebrow">Community organizations</span>
+              <h3 style="font-size:1.6rem">Not a vendor? You can still join us.</h3>
+              <p style="color:var(--ink-soft)">Each week we reserve space for local nonprofits and community organizations to table at the market — meet neighbors, share your mission, sign people up. If your organization serves the Elmwood Village or the wider Buffalo community, we'd love to host you for a Saturday.</p>
+              <a class="btn btn--ghost" href="#" data-community-form>Community organization application</a>
+              <p class="note mt-1">Community table applications are reviewed on a rolling basis throughout the season.</p>
+            </div>
+            <div class="ph ph--flowers ph--frame" role="img" aria-label="Placeholder: a community organization's table with flyers and a hand-painted banner"></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/vendors-data.js"></script>
+  <script src="js/news-data.js"></script>
+  <script src="js/site.js"></script>
+  <script>
+    /* Point the community-organization button at the form URL from config */
+    document.addEventListener("DOMContentLoaded", function () {
+      document.querySelectorAll("[data-community-form]").forEach(function (el) {
+        el.setAttribute("href", SITE_CONFIG.applications.communityFormUrl);
+      });
+    });
+  </script>
+</body>
+</html>

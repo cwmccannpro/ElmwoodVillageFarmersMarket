@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>News — Elmwood Village Farmers Market</title>
+  <meta name="description" content="News from the Elmwood Village Farmers Market in Buffalo, NY.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="news">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header id="site-header" class="site-header"></header>
+
+  <main id="main">
+    <article class="section post-header">
+      <div class="wrap" id="post-mount">
+        <!-- Post content renders here from js/news-data.js (post.html?id=...) -->
+      </div>
+    </article>
+
+    <section class="section section--tight">
+      <div class="wrap">
+        <div class="hours-block" style="max-width:560px">
+          <span class="big" data-cfg="whenLine"></span>
+          <span class="sub">Season: <span data-cfg="seasonRange"></span></span>
+          <span class="sub" data-cfg="locationLong"></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/vendors-data.js"></script>
+  <script src="js/news-data.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>

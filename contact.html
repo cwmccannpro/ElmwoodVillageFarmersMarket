@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; Directions — Elmwood Village Farmers Market</title>
+  <meta name="description" content="Find the Elmwood Village Farmers Market: Bidwell Parkway at Elmwood Avenue, Buffalo, NY. Saturdays 8am–1pm. Email market@elmwoodvillage.org or send us a message.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header id="site-header" class="site-header"></header>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="wrap">
+        <span class="eyebrow">Find us</span>
+        <h1>See you Saturday morning.</h1>
+        <p class="lede">We're on the Bidwell Parkway green at Elmwood Avenue — <span data-cfg="whenLine"></span>, <span data-cfg="seasonRange"></span>, rain or shine.</p>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="wrap">
+        <div class="split" style="align-items:start">
+
+          <!-- ==== Visit info ==== -->
+          <div class="reveal">
+            <div class="hours-block">
+              <span class="big" data-cfg="whenLine"></span>
+              <span class="sub">Season: <span data-cfg="seasonRange"></span></span>
+              <span class="sub" data-cfg="locationLong"></span>
+            </div>
+            <div class="panel mt-2">
+              <h3>Get in touch</h3>
+              <p style="color:var(--ink-soft)">Email is the best way to reach the market manager:</p>
+              <p style="font-size:1.15rem;font-weight:600"><a data-cfg-href="email" href="#"><span data-cfg="email"></span></a></p>
+              <p style="color:var(--ink-soft);margin-bottom:.5rem">Or find us on social — we post weekly updates, weather calls, and vendor lineups:</p>
+              <p style="display:flex;gap:.75rem;margin:0">
+                <a class="btn btn--ghost" data-cfg-href="facebook" href="#" target="_blank" rel="noopener">Facebook</a>
+                <a class="btn btn--ghost" data-cfg-href="instagram" href="#" target="_blank" rel="noopener">Instagram</a>
+              </p>
+            </div>
+            <div class="panel mt-2">
+              <h3>Getting here</h3>
+              <p style="color:var(--ink-soft);margin:0">The market sits on the Bidwell Parkway median between Elmwood Avenue and Colonial Circle. Street parking is available on surrounding blocks; the market is also an easy walk or bike ride from anywhere in the Elmwood Village, and Metro Bus routes serve Elmwood Avenue.</p>
+            </div>
+          </div>
+
+          <!-- ==== Contact form ==== -->
+          <div class="reveal">
+            <div class="panel">
+              <h3>Send us a message</h3>
+              <form id="contact-form" novalidate>
+                <div class="form-grid">
+                  <div class="field" data-required>
+                    <label for="cf-name">Name</label>
+                    <input type="text" id="cf-name" name="name" autocomplete="name" required>
+                    <span class="error-msg">Please enter your name.</span>
+                  </div>
+                  <div class="field" data-required>
+                    <label for="cf-email">Email</label>
+                    <input type="email" id="cf-email" name="email" autocomplete="email" required>
+                    <span class="error-msg">Please enter a valid email address.</span>
+                  </div>
+                  <div class="field full">
+                    <label for="cf-phone">Phone <span style="font-weight:400;color:var(--ink-soft)">(optional)</span></label>
+                    <input type="tel" id="cf-phone" name="phone" autocomplete="tel">
+                  </div>
+                  <div class="field full" data-required>
+                    <label for="cf-comments">Comments</label>
+                    <textarea id="cf-comments" name="comments" rows="6" required></textarea>
+                    <span class="error-msg">Please tell us what's on your mind.</span>
+                  </div>
+                  <div class="full">
+                    <button type="submit" class="btn btn--solid">Send message</button>
+                  </div>
+                </div>
+              </form>
+              <div id="form-success" class="form-success" role="status">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M8 12.5l2.7 2.7L16.5 9"/></svg>
+                <h3 tabindex="-1">Thanks — message sent!</h3>
+                <p style="color:var(--ink-soft)">We'll get back to you soon. In the meantime, see you Saturday on the parkway.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==== Map ==== -->
+    <section class="section section--tight">
+      <div class="wrap">
+        <span class="eyebrow">The corner of Elmwood &amp; Bidwell</span>
+        <iframe class="map-frame" data-cfg-map src="" title="Map: Elmwood Village Farmers Market at Bidwell Parkway and Elmwood Avenue, Buffalo, NY" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        <p class="note mt-1"><a data-cfg-href="mapLink" href="#" target="_blank" rel="noopener">Open in Google Maps →</a></p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/vendors-data.js"></script>
+  <script src="js/news-data.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>
